@@ -30,7 +30,7 @@
   .strip span{font-size:7.6pt;color:var(--muted);line-height:1.2;display:block}
 
   .body{flex:1;display:grid;grid-template-columns:1fr 58mm}
-  main{padding:3.6mm 5mm 3mm 9mm;font-size:8.2pt;line-height:1.3}
+  main{padding:3.2mm 5mm 2.5mm 9mm;font-size:7.9pt;line-height:1.26}
   aside{background:var(--soft);padding:3.6mm 6mm 3mm 5mm;font-size:8pt;line-height:1.3;border-left:1px solid var(--line)}
 
   h2{font-size:10.5pt;font-weight:800;color:var(--navy);text-transform:uppercase;letter-spacing:.4px;margin:2.8mm 0 1.4mm;display:flex;align-items:center;gap:2mm}
@@ -38,7 +38,7 @@
   h2:first-child{margin-top:0}
   .profile{text-align:justify}
 
-  .box{border-radius:2.2mm;padding:2.4mm 3.4mm 2.4mm;margin-top:2.4mm}
+  .box{border-radius:2.2mm;padding:2.2mm 3.4mm 2.2mm;margin-top:2.1mm}
   .fire{background:var(--red-soft);border:1.3px solid var(--red)}
   .surete{background:var(--steel-soft);border:1.3px solid var(--steel)}
   .box-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.2mm}
@@ -46,10 +46,17 @@
   .fire .box-head h2{color:var(--red)}
   .surete .box-head h2{color:var(--steel)}
   .surete .box-head h2::before{background:var(--steel)}
-  .tag{color:#fff;font-size:7.6pt;font-weight:700;padding:.6mm 2.2mm;border-radius:3mm}
+  .tag{color:#fff;font-size:7.6pt;font-weight:700;padding:.6mm 2.2mm;border-radius:3mm;white-space:nowrap}
   .fire .tag{background:var(--red)} .surete .tag{background:var(--steel)}
-  .job + .job{margin-top:1.6mm;padding-top:1.4mm;border-top:1px dashed #d9b3ba}
+  .job + .job{margin-top:2mm;padding-top:1.8mm;border-top:1.2px solid #e5b9c1}
   .surete .job + .job{border-top-color:#b9c9da}
+  .aidant{background:var(--soft);border:1.3px solid #8a94a3}
+  .aidant .box-head h2{color:var(--navy);font-size:8.9pt;letter-spacing:.2px}
+  .aidant .box-head h2::before{background:#8a94a3}
+  .aidant .tag{background:#5b6472}
+  .aidant .note{text-align:justify}
+  .other{margin-top:2.6mm}
+  .other h2{margin:0 0 .8mm}
   .jt{display:flex;justify-content:space-between;align-items:baseline;gap:3mm}
   .jt h3{font-size:9.1pt;font-weight:800;color:var(--navy)}
   .jt .d{font-size:8.1pt;font-weight:700;color:var(--red);white-space:nowrap}
@@ -67,6 +74,10 @@
   .other .note{margin:.2mm 0 1mm;color:var(--ink)}
 
   aside h2{font-size:9.4pt;margin:3mm 0 1.3mm}
+  .folio{display:block;text-decoration:none;background:var(--navy);color:#fff;border-radius:1.8mm;padding:2mm 2.6mm;border-left:3px solid var(--red)}
+  .folio .lbl{display:block;font-size:7.2pt;text-transform:uppercase;letter-spacing:.5px;color:#ff9aa5;font-weight:700}
+  .folio b{display:block;font-size:9.6pt;margin:.4mm 0 .3mm}
+  .folio span:last-child{display:block;font-size:7.4pt;color:#d6dbe4;line-height:1.25}
   .dip{background:#fff;border:1px solid var(--line);border-left:3px solid var(--red);border-radius:1.4mm;padding:1.3mm 2.2mm;margin-bottom:1.2mm}
   .dip b{color:var(--navy);font-size:8.8pt}
   .dip span{display:block;color:var(--muted);font-size:7.6pt}
@@ -86,7 +97,7 @@
   <div>
     <div class="name"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ff4d5e" d="M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5.67zM11.71 19c-1.78 0-3.22-1.4-3.22-3.14 0-1.62 1.05-2.76 2.81-3.12 1.77-.36 3.6-1.21 4.62-2.58.39 1.29.59 2.65.59 4.04 0 2.65-2.15 4.8-4.8 4.8z"/></svg>David <span>GENTY</span></div>
     <div class="title">Agent SSIAP 1 <em>·</em> Chef d'équipe SSIAP 2</div>
-    <div class="seek">Sécurité incendie &amp; sûreté · <b>ouvert à une POEI</b></div>
+    <div class="seek">Sécurité incendie &amp; sûreté · <b>disponible pour un poste SSIAP 1 ou SSIAP 2</b></div>
   </div>
   <div class="contact">
     <b>linkedin.com/in/david--genty</b><br>
@@ -100,18 +111,18 @@
 <div class="body">
 <main>
   <h2>Profil</h2>
-  <p class="profile">Fort de plus de quinze ans d'expérience dans la sécurité, dont la sécurité incendie en France de 2006 à 2014, comme agent SSIAP 1 puis chef d'équipe SSIAP 2, j'ai développé une solide pratique de la prévention des risques, de la coordination des équipes et de la gestion des interventions. Mon parcours s'est poursuivi en Belgique dans la sûreté et le gardiennage, notamment comme chef de poste sur un site industriel classé Seveso à Bruxelles. Je souhaite aujourd'hui mettre cette double expérience au service d'un employeur en France, sur un poste <b>SSIAP 1 ou SSIAP 2</b>. Une <b>POEI</b> pourrait être étudiée avec un employeur et France Travail pour les remises à niveau SSIAP 1 et 2, la formation SST et, selon le poste, le TFP APS.</p>
+  <p class="profile"><b>Plus de 15 ans d'expérience en sécurité incendie et sûreté</b>, dont des fonctions de <b>chef d'équipe SSIAP 2</b> chez deux employeurs (2010 – 2014). Expérience en <b>centre commercial (ERP)</b>, en <b>immeubles tertiaires</b> et sur un <b>site industriel classé Seveso</b>, où j'ai été chef de poste en totale autonomie. Coordination d'un PC sécurité, encadrement d'agents SSIAP 1, gestion des interventions et secours à personne. <b>Disponible pour un poste SSIAP 1 ou SSIAP 2</b>, à Paris et en périphérie. Prêt à suivre rapidement les remises à niveau nécessaires, notamment dans le cadre d'une <b>POEI</b> avec mon futur employeur.</p>
 
   <div class="box fire">
     <div class="box-head"><h2>Sécurité incendie en France</h2><span class="tag">2006 – 2014</span></div>
 
     <div class="job">
       <div class="jt"><h3>Chef d'équipe SSIAP 2 (et agent SSIAP 1)</h3><span class="d">Nov. 2012 – Janv. 2014</span></div>
-      <div class="co"><b>SAMSIC Sécurité</b> · Centre commercial So Ouest, Levallois-Perret (92) – environ 100 boutiques et un cinéma</div>
+      <div class="co"><b>SAMSIC Sécurité</b> · Centre commercial So Ouest (ERP avec cinéma), Levallois-Perret (92)</div>
       <ul>
-        <li>Coordination du PC sécurité et répartition des tâches de deux agents SSIAP 1 ; SSI, rondes, essais périodiques.</li>
-        <li>Secours à personne : appel, accueil et guidage des secours, sécurisation de la zone, lien avec la sûreté et la technique.</li>
-        <li>Prévention auprès des boutiques (moyens de secours visibles et accessibles) ; accompagnement des nouveaux agents.</li>
+        <li>Coordination du PC sécurité et <b>encadrement de deux agents SSIAP 1</b> : répartition des tâches, rondes, essais périodiques du SSI.</li>
+        <li>Prise en charge des <b>secours à personne</b> (environ une dizaine par mois) : appel, accueil et guidage des secours, sécurisation de la zone.</li>
+        <li>Prévention auprès d'environ 100 boutiques (moyens de secours visibles et accessibles) ; formation des nouveaux agents.</li>
       </ul>
     </div>
 
@@ -119,9 +130,9 @@
       <div class="jt"><h3>Agent SSIAP 1, puis chef d'équipe SSIAP 2</h3><span class="d">Févr. 2010 – Déc. 2011</span></div>
       <div class="co"><b>Lancry Protection Sécurité</b> (aujourd'hui Atalian) · Siège de Groupama, Paris 8e</div>
       <ul>
-        <li>Chef d'équipe sur proposition des responsables du site : coordination des agents, main courante, suivi des interventions techniques.</li>
-        <li>Préparation des permis de feu sous la supervision du chef de site : mesures de prévention, suivi du chantier, contrôle de la zone en fin de travaux.</li>
-        <li>Sécurité incendie des événements organisés dans l'amphithéâtre : consignes, prévention, accueil et briefing des renforts.</li>
+        <li><b>Nommé chef d'équipe</b> sur proposition des responsables du site : coordination des agents, main courante, suivi des interventions techniques.</li>
+        <li>Préparation d'une cinquantaine de <b>permis de feu</b> sous la supervision du chef de site : mesures de prévention, suivi du chantier, contrôle de fin de travaux.</li>
+        <li>Sécurité incendie d'une trentaine d'événements en amphithéâtre : consignes, briefing des renforts, cheminements.</li>
       </ul>
     </div>
 
@@ -129,11 +140,11 @@
       <div class="jt"><h3>Agent de sécurité incendie SSIAP 1</h3><span class="d">Déc. 2006 – Janv. 2010</span></div>
       <div class="co"><b>GORON SA</b> · Sites Groupama de Noisy-le-Grand (Le Marne, Le Piazza) et Bry-sur-Marne</div>
       <ul>
-        <li>PC sécurité et SSI de catégorie A ; rondes : extincteurs, issues, éclairage de sécurité, portes coupe-feu ; anomalies transmises et tracées.</li>
+        <li>PC sécurité et SSI de catégorie A ; rondes : extincteurs, issues, éclairage de sécurité, portes coupe-feu ; anomalies transmises et tracées en main courante.</li>
         <li>Suivi des permis de feu sur le site Le Marne : mesures de prévention, suivi des travaux, contrôle de la zone en fin de chantier.</li>
-        <li>Remplacement du chef de site pendant environ un mois : plannings, couverture des postes, dispatching, comptes rendus au client.</li>
+        <li><b>Remplacement du chef de site</b> pendant environ un mois : plannings, couverture des postes, dispatching, comptes rendus au client.</li>
         <li>Tentative de vol repérée en ronde : police alertée, situation suivie jusqu'à son arrivée – <b>remerciements écrits de l'employeur</b>.</li>
-        <li>Passage à la main courante électronique : recueil des besoins des agents, essais, formation des collègues.</li>
+        <li>Passage à la main courante électronique : recueil des besoins, essais, formation des collègues.</li>
       </ul>
     </div>
   </div>
@@ -144,34 +155,44 @@
       <div class="jt"><h3>Agent mobile, puis chef de poste</h3><span class="d">Oct. 2017 – Mai 2023</span></div>
       <div class="co"><b>Securitas</b> · Site Elia (réseau électrique, site classé Seveso), Bruxelles</div>
       <ul>
-        <li>Agent mobile jusqu'en 2019 environ, puis chef de poste seul en poste, de nuit (un agent par site) et de jour surtout le week-end ; priorités, alerte aux services compétents, consignes.</li>
-        <li>Accueil des visiteurs et entreprises extérieures ; badges délivrés uniquement après validation ; lien avec les services techniques.</li>
-        <li>Essais de la main courante électronique et des rondes sur terminal mobile ; formation des collègues et des nouveaux agents.</li>
+        <li>Agent mobile jusqu'en 2019 environ, puis <b>chef de poste en totale autonomie</b>, de nuit (un agent par site) et de jour surtout le week-end : hiérarchisation des incidents, alerte des services compétents, application stricte des consignes.</li>
+        <li><b>Contrôle d'accès</b> des visiteurs et entreprises extérieures : badges délivrés uniquement après validation des responsables ; lien avec les services techniques.</li>
+        <li>Tests de la main courante électronique et des rondes sur terminal mobile lors de leur mise en place ; formation des collègues et des nouveaux agents.</li>
       </ul>
     </div>
     <div class="job">
       <div class="jt"><h3>Agent de gardiennage polyvalent</h3><span class="d">Juin 2014 – Sept. 2017</span></div>
       <div class="co"><b>G4S</b> (contrat repris par Securitas) · Commerces rue Neuve, urgences hospitalières, gares</div>
       <ul>
-        <li>Présence préventive, désescalade par le dialogue, coordination avec le dispatching et la police ; prévention des vols et interventions coordonnées avec les équipes des commerces.</li>
+        <li>Présence préventive et <b>désescalade</b> par le dialogue ; coordination avec le dispatching et la police ; <b>plus de 100 vols détectés et signalés</b>.</li>
         <li>Renfort sécurité sur le site Elia après les attentats de 2016, puis affectation sur ce site, maintenue par Securitas.</li>
       </ul>
     </div>
   </div>
 
+  <div class="box aidant">
+    <div class="box-head"><h2>Aidant familial et développement de compétences</h2><span class="tag">Depuis juin 2023</span></div>
+    <p class="note">Accompagnement familial en tant qu'aidant non professionnel et non rémunéré. En parallèle, développement de compétences en informatique, réseaux, outils no-code et automatisation, à travers des formations (Cisco Networking Academy) et des projets personnels. Veille professionnelle continue dans le domaine de la sécurité incendie et de la sûreté.</p>
+  </div>
+
   <div class="other">
-    <div class="row"><span><b>Aidant familial et développement de compétences</b></span><span class="d">Depuis juin 2023</span></div>
-    <p class="note">Période hors emploi consacrée à l’accompagnement familial, en tant qu’aidant non professionnel et non rémunéré, ainsi qu’à l’apprentissage autodidacte en informatique : réseaux, outils no-code et automatisation, avec réalisation de projets personnels.</p>
+    <h2>Premières expériences</h2>
     <div class="row"><span><b>Auditeur quai</b> (UPS) · <b>Équipier commercial</b> (Promocash)</span><span class="d">2003 – 2006</span></div>
   </div>
 </main>
 
 <aside>
+  <a class="folio" href="https://davidgenty.github.io/">
+    <span class="lbl">Portfolio en ligne</span>
+    <b>davidgenty.github.io</b>
+    <span>Parcours détaillé, missions et formulaire de contact</span>
+  </a>
+
   <h2>Diplômes</h2>
   <div class="dip"><b>SSIAP 2</b><span>Chef d'équipe sécurité incendie · FMS · 2010</span></div>
   <div class="dip"><b>SSIAP 1</b><span>Agent de sécurité incendie · FMS · 2006</span></div>
   <div class="dip"><b>Agent de gardiennage</b><span>Loi Tobback (Belgique) · G4S · 2014</span></div>
-  <div class="dip todo"><b>À suivre (POEI à étudier)</b><span>Remises à niveau SSIAP 1 et 2, formation SST complète, TFP APS si le poste l'exige</span></div>
+  <div class="dip todo"><b>Remises à niveau à suivre</b><span>SSIAP 1 et 2, SST complète, TFP APS si le poste l'exige · envisageables en POEI avec l'employeur</span></div>
 
   <h2>Compétences</h2>
   <div class="grp">Sécurité incendie</div>
