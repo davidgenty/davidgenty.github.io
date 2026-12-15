@@ -110,6 +110,12 @@ strong{font-weight:650}
 .hero-lead strong{color:#fff}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
 
+/* Portrait personnel : un repère humain discret, devant l'ambiance du PC sécurité. */
+.hero-personal{min-width:0;display:grid;gap:16px;align-self:end}
+.hero-portrait{position:relative;width:min(100%,290px);height:260px;margin:0 auto;overflow:hidden;border-radius:20px 20px 8px 8px;background:radial-gradient(circle at 54% 37%,rgba(240,167,58,.22),rgba(17,35,54,.36) 52%,rgba(9,17,29,.78) 100%);border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 50px -22px rgba(0,0,0,.7)}
+.hero-portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 21%}
+.hero-portrait figcaption{position:absolute;inset:auto 0 0;padding:24px 12px 10px;text-align:center;font-family:var(--f-display);font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:linear-gradient(0deg,rgba(9,17,29,.85),transparent)}
+
 /* Panneau « recherche en cours » — clin d'œil à un afficheur de tableau, sans imitation technique */
 .status-panel{background:rgba(9,17,29,.82);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:22px 22px 8px;box-shadow:0 24px 50px -24px rgba(0,0,0,.7);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .status-head{display:flex;align-items:center;gap:10px;font-family:var(--f-display);font-size:1rem;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-soft);padding-bottom:14px;border-bottom:1px dashed rgba(255,255,255,.18)}
@@ -318,6 +324,8 @@ strong{font-weight:650}
   .hero-media img{object-position:78% center}
   .hero-media figcaption{top:12px;bottom:auto}
   .hero-grid{grid-template-columns:1fr;min-height:0;padding:8px 0 56px;gap:32px}
+  .hero-personal{grid-template-columns:minmax(0,210px) minmax(0,1fr);align-items:end}
+  .hero-portrait{height:210px;width:210px}
 
   .split-head,.split-head-rev,.method-intro{grid-template-columns:1fr}
   .framed{max-width:640px}
@@ -335,6 +343,8 @@ strong{font-weight:650}
   .brand-text small{display:none}
   .hero h1{font-size:clamp(2.6rem,13vw,3.4rem)}
   .hero-actions .btn{flex:1 1 100%}
+  .hero-personal{grid-template-columns:1fr}
+  .hero-portrait{width:190px;height:190px}
   .status-list div{grid-template-columns:1fr;gap:2px}
   .ladder{grid-template-columns:1fr;gap:10px}
   .step{padding:14px 16px}
