@@ -54,11 +54,11 @@ skillTabs.forEach((tab) => {
 
 const careerData = {
   transition: {
-    years: '2023 — 2026', state: 'transition', title: 'Montée en compétences · autodidacte', location: 'Bruxelles → Paris',
+    years: '2023 — 2026', state: 'autoformation', title: 'Montée en compétences · autodidacte', location: 'Bruxelles → Paris',
     points: [
       'Période consacrée à l’accompagnement familial et à la formation.',
       'Aide à l’utilisation de l’IA auprès de résidents et de personnel en EHPAD.',
-      'Évolution progressive vers les systèmes et réseaux, le cloud, puis le No-Code, l’automatisation et l’IA appliquée.'
+      'Apprentissage des systèmes et réseaux, du cloud, puis du No-Code, de l’automatisation et de l’IA appliquée en complément de mon parcours en sécurité.'
     ],
     tags: ['Résilience', 'Accompagnement', 'Veille professionnelle']
   },
